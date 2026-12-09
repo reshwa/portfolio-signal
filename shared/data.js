@@ -125,7 +125,7 @@ window.RV = {
 
   builds: [
     {
-      id: "snera", name: "Snera", icon: "assets/snera-icon.svg", hue: "#8265ff",
+      id: "snera", name: "Snera", icon: "assets/app-snera.svg", hue: "#8265ff",
       kind: "macOS app", year: "2026", lens: ["ai", "product"],
       line: "Private voice dictation for macOS.",
       title: "Speak anywhere on a Mac, and clean text lands at the cursor without leaving the machine.",
@@ -155,7 +155,7 @@ window.RV = {
       proof: [["4", "writing styles: email, commit, jira, raw"], ["2.5s", "segments transcribed while you speak"], ["0", "network calls in Local-Only mode"]]
     },
     {
-      id: "killer", name: "Killer", hue: "#ff4d5e", glyph: "K",
+      id: "killer", name: "Killer", icon: "assets/app-killer.svg", hue: "#ff4d5e", glyph: "K",
       kind: "Open-source video tool", year: "2026", lens: ["ai", "product"],
       line: "Long videos in, vertical shorts out, with a score that shows its working.",
       title: "Turns long videos into vertical shorts, and explains why each clip was picked.",
@@ -186,7 +186,7 @@ window.RV = {
       proof: [["3.1x", "faster than real time"], ["227", "automated tests"], ["100", "point rubric across 5 signals"]]
     },
     {
-      id: "kelven", name: "Kelven", hue: "#f2994a", glyph: "Kv",
+      id: "kelven", name: "Kelven", icon: "assets/app-kelven.svg", hue: "#f2994a", glyph: "Kv",
       kind: "Local voice service", year: "2026", lens: ["ai", "product"],
       line: "Text to speech and dictation on your own computer, behind a clean HTTP API.",
       title: "A voice API that runs on your own machine: 51 voices, no account, no per-character billing.",
@@ -214,7 +214,7 @@ window.RV = {
       proof: [["51", "voices"], ["13", "languages"], ["26", "models"]]
     },
     {
-      id: "growthos", name: "GrowthOS", hue: "#c6f432", glyph: "G",
+      id: "growthos", name: "GrowthOS", icon: "assets/app-growthos.svg", hue: "#c6f432", glyph: "G",
       kind: "Marketing workspace", year: "2026", lens: ["ai", "bd"],
       line: "Plans, writes, audits, schedules and launches campaigns. It runs Huzo's marketing.",
       title: "A marketing team in one app, and the engine behind Huzo's launch.",
@@ -244,7 +244,7 @@ window.RV = {
       proof: [["26", "MCP tools"], ["29", "CLI commands"], ["30+", "open-source projects studied"]]
     },
     {
-      id: "floapi", name: "FLOAPI", hue: "#5b8cff", glyph: "F",
+      id: "floapi", name: "FLOAPI", icon: "assets/app-floapi.svg", hue: "#5b8cff", glyph: "F",
       kind: "Web data platform", year: "2026", lens: ["ai", "product"],
       line: "A store, a console and a REST API for web data actors.",
       title: "A full-stack platform where small programs collect web data on demand or on a schedule.",
@@ -278,7 +278,7 @@ window.RV = {
       ]
     },
     {
-      id: "dictor", name: "Dictor", hue: "#2ec4a6", glyph: "D",
+      id: "dictor", name: "Dictor", icon: "assets/app-dictor.svg", hue: "#2ec4a6", glyph: "D",
       kind: "AI co-worker", year: "2026", lens: ["ai"],
       line: "An AI co-worker in Slack or the terminal that asks before anything sensitive.",
       title: "An agent that works in Slack, runs tools in a sandbox, and asks before anything sensitive.",
@@ -306,7 +306,7 @@ window.RV = {
       proof: [["4", "model providers"], ["1 credit", "equals $0.0025 of model cost"], ["0", "keys needed for the smoke test"]]
     },
     {
-      id: "skillrouter", name: "Skill Router", hue: "#e8e6df", glyph: "SR",
+      id: "skillrouter", name: "Skill Router", icon: "assets/app-skillrouter.svg", hue: "#e8e6df", glyph: "SR",
       kind: "Agent tooling", year: "2026", lens: ["ai"],
       line: "Picks the right AI agent skills for a task and keeps the active set lean.",
       title: "A dispatcher that picks the right agent skills for a task, and saves about 10.7K tokens a session.",
@@ -334,7 +334,7 @@ window.RV = {
       proof: [["10.7K", "tokens saved per session"], ["160", "skills indexed"], ["4", "ways to combine skills"]]
     },
     {
-      id: "repocy", name: "Repocy", hue: "#14b8a6", glyph: "R",
+      id: "repocy", name: "Repocy", icon: "assets/app-repocy.svg", hue: "#14b8a6", glyph: "R",
       kind: "Career data tool", year: "2026", lens: ["product", "ai", "strategy"],
       line: "Turns a pile of CVs into one provable source of truth, then tailors a CV to a job.",
       title: "Reconciles every CV, cover letter and LinkedIn export into one record that can be proved line by line.",
@@ -364,7 +364,7 @@ window.RV = {
       proof: [["203", "files reconciled"], ["17", "sheets in the Excel mirror"], ["3", "output formats: Markdown, CSV, Excel"]]
     },
     {
-      id: "resbui", name: "ResBui", icon: "assets/resbui-icon.svg", hue: "#0a84ff",
+      id: "resbui", name: "ResBui", icon: "assets/app-resbui.svg", hue: "#0a84ff",
       kind: "Resume builder", year: "2026", lens: ["product", "ai"],
       line: "A resume builder that shows you what screening software sees.",
       title: "Shows you what screening software reads, and refuses AI edits that invent facts.",
@@ -394,7 +394,7 @@ window.RV = {
       proof: [["2", "engines, matching output"], ["24h", "until uploads are deleted"], ["3", "checks on every export: X-Ray, rubric, honesty"]]
     },
     {
-      id: "anime", name: "Anime", icon: "assets/anime-icon.svg", hue: "#2456e6",
+      id: "anime", name: "Anime", icon: "assets/app-anime.svg", hue: "#2456e6",
       kind: "Pet and plant platform", year: "2026", lens: ["product"],
       line: "Animal + Me: one platform for the welfare of pets and plants.",
       title: "A platform for pets and plants: adoption, playdates, care and emergencies, around one profile.",

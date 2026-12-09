@@ -285,7 +285,7 @@
       return '<div class="abs win"><div class="sb"><b>Workspace</b><p># general</p><p class="on"># growth</p><p># research</p><small>APPS</small><p class="live">Dictor</p></div>' +
         '<div class="main"><div class="hd"># growth</div><div class="msgs">' +
         '<div class="msg"><span class="av" style="background:#5d6680">You</span><div><h6>You <small>10:42</small></h6><p><span class="at">@dictor</span> fetch a competitor\u2019s pricing page and write a 5-bullet summary to pricing-summary.md</p></div></div>' +
-        '<div class="msg"><span class="av" style="background:#2ec4a6;color:#062b24">D</span><div><h6>Dictor <small>10:42</small></h6><p>Done. Summary saved to pricing-summary.md.</p><div class="tools"><span>web_fetch</span><span>fs_write</span></div>' +
+        '<div class="msg"><span class="av" style="overflow:hidden"><img src="assets/app-dictor.svg" alt="" style="width:100%;height:100%;display:block"></span><div><h6>Dictor <small>10:42</small></h6><p>Done. Summary saved to pricing-summary.md.</p><div class="tools"><span>web_fetch</span><span>fs_write</span></div>' +
         '<div class="ask"><p>Next step needs approval: <code>code_exec</code> wants to run <code>python chart.py</code></p><div class="btns"><span class="p">Yes, once</span><span>Always</span><span>No</span></div></div></div></div>' +
         '</div><div class="meter"><span>policy: ask</span><span>this task: 3.2 credits ($0.008)</span></div></div></div>';
     },
@@ -316,7 +316,7 @@
     resbui: function () {
       var lines = function (n, w) { var s = ""; for (var i = 0; i < n; i++) s += '<div class="l" style="width:' + (w[i % w.length]) + '%"></div>'; return s; };
       return '<div class="abs pg"><div class="n"></div><div class="s"></div><div class="h"></div>' + lines(5, [96, 88, 92, 70, 84]) + '<div class="h"></div>' + lines(4, [90, 95, 78, 66]) + '<div class="h"></div>' + lines(3, [80, 92, 60]) + '<div class="h"></div>' + lines(2, [88, 54]) + '<div class="abs scan"></div></div>' +
-        '<div class="abs xr"><div class="xh"><img src="assets/resbui-icon.svg" alt=""><div><b>ATS X-Ray</b><small>What screening software reads in your export</small></div></div>' +
+        '<div class="abs xr"><div class="xh"><img src="assets/app-resbui.svg" alt=""><div><b>ATS X-Ray</b><small>What screening software reads in your export</small></div></div>' +
         '<div class="row">Contact<span>Parsed</span></div><div class="row">Experience<span>Parsed</span></div><div class="row">Education<span>Parsed</span></div><div class="row">Skills<span>Parsed</span></div><div class="row">Dates<span>Consistent</span></div>' +
         '<div class="no"><b>Honesty check: edit rejected</b><p>The AI rewrite added \u201840% growth\u2019, which is not in your history. The original line was kept.</p></div></div>';
     },
