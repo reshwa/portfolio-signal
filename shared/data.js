@@ -10,13 +10,13 @@ window.RV = {
     linkedin: "https://www.linkedin.com/in/vbreshwadithya",
     city: "Bengaluru",
     tz: "Asia/Kolkata",
-    now: "Business Development & Product Management at Huzo",
+    now: "Head of Engineering, Mobile & Web Apps at Huzo",
     statement: "Product, strategy and business development. I research the market, make the plan, and build the product myself.",
     open: "Open to product, strategy and business development roles",
     relocate: "Based in Bengaluru, open to relocation",
     languages: "Tamil, English, Hindi, French",
     facts: [
-      "Business Development & Product Management at Huzo",
+      "Head of Engineering, Mobile & Web Apps at Huzo",
       "MBA in International Business, IIFT Delhi; B.E. Mechanical, BIT Mesra",
       "35+ projects, proposals and RFPs across 8 regions at RocSearch",
       "Co-founded a health-tech start-up and raised INR 2.5M from 6 angels",
@@ -33,7 +33,7 @@ window.RV = {
     title: "Took a strength training app from first spec to launch on Google Play and the web.",
     year: "2026",
     dates: "Feb 2026 - Present",
-    role: "Business Development & Product Management",
+    role: "Head of Engineering, Mobile & Web Apps",
     status: "Live on Google Play and the web",
     audience: "18 to 34 year old regular strength trainees",
     stack: ["Kotlin", "Jetpack Compose", "Next.js", "Supabase"],
@@ -69,7 +69,7 @@ window.RV = {
 
   roles: [
     {
-      id: "huzo", org: "Huzo", title: "Business Development & Product Management",
+      id: "huzo", org: "Huzo", title: "Head of Engineering, Mobile & Web Apps",
       dates: "Feb 2026 - Present", place: "Bengaluru", case: "huzo",
       headline: "Took Huzo from first spec to launch on 2 platforms, and own its go-to-market.",
       points: [
